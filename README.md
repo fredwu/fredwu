@@ -2,9 +2,8 @@ Hi, I'm **Fred Wu** — CTO, software consultant, and indie maker based in Melbo
 
 ### What I'm building
 
-- **[Hourbun](https://hourbun.com)** — Fast, flat-rate time tracking and invoicing for freelancers, consultants, and small teams, with GitHub issue time tracking ([browser extension](https://hourbun.com/integrations/github)) and a REST API & [MCP server](https://hourbun.com/developers) for Claude, ChatGPT, and Cursor.
+- **[Hourbun](https://hourbun.com)** — Fast, flat-rate time tracking and invoicing for freelancers, consultants, and small teams, with GitHub issue time tracking ([browser extension](https://hourbun.com/integrations/github)) and a REST API & [MCP server](https://hourbun.com/developers) for Claude, ChatGPT, Cursor and more.
 - **[Persumi](https://persumi.com)** — Multi-persona writing and blogging platform with AI summaries, audio versions, and RSS feeds.
-- **[Rizz.farm](https://rizz.farm)** — AI-assisted Reddit lead discovery that surfaces relevant threads and drafts helpful replies.
 - **[FeedBun](https://feedbun.com)** — Browser extension and mobile app that decodes food labels and recipes with evidence-backed ingredient insights.
 
 ### Elsewhere
