@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fred Wu&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 5110, Total Commits  (last year) : 615, Total PRs: 135, Total Issues: 60, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 5107, Total Commits  (last year) : 615, Total PRs: 135, Total Issues: 60, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 43.154880753750156;
+        stroke-dashoffset: 43.15535299403373;
       }
     }
   
